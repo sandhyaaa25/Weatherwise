@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeatherWise App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>WeatherWise</h1>
+
+    <input type="text" id="cityInput" placeholder="Enter city name" />
+    <button onclick="getWeather()">Get Weather</button>
+
+    <div class="weather-box" id="weatherBox">
+      <div class="icon" id="icon"></div>
+      <div class="temp" id="temp"></div>
+      <div class="desc" id="desc"></div>
+
+      <div class="climate">
+        <p id="humidity"></p>
+        <p id="wind"></p>
+        <p id="pressure"></p>
+      </div>
+
+      <div class="alerts" id="alerts"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

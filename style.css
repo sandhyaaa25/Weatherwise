@@ -1,0 +1,93 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #fff;
+  color: #0077ff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e1e1e1;
+}
+
+.weather-box {
+  margin-top: 25px;
+  display: none;
+}
+
+.temp {
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.desc {
+  font-size: 20px;
+  margin-top: 5px;
+  text-transform: capitalize;
+}
+
+.icon img {
+  width: 100px;
+  margin-top: 10px;
+}
+
+/* Climate Info */
+.climate p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+/* Alerts */
+.alerts {
+  margin-top: 15px;
+  padding: 12px;
+  background: rgba(255, 50, 50, 0.25);
+  border-left: 4px solid red;
+  border-radius: 10px;
+  display: none;
+  font-size: 14px;
+  text-align: left;
+}
